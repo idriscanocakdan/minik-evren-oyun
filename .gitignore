@@ -1,0 +1,7 @@
+node_modules/
+ios/
+www/
+assets/
+capacitor.config.json
+package-lock.json
+*.p8
